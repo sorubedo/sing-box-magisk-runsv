@@ -1,6 +1,6 @@
 {
-  "version": "1.14.7",
-  "versionCode": 11407900,
-  "zipUrl": "https://github.com/sorubedo/sing-box-magisk-runsv/releases/download/v1.14.7/sing-box-runsv-1.14.7-nomount-x86_64.zip",
+  "version": "1.14.8",
+  "versionCode": 11408900,
+  "zipUrl": "https://github.com/sorubedo/sing-box-magisk-runsv/releases/download/v1.14.8/sing-box-runsv-1.14.8-nomount-x86_64.zip",
   "changelog": "https://raw.githubusercontent.com/sorubedo/sing-box-magisk-runsv/main/update/stable/changelog.md"
 }
