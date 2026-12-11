@@ -4,8 +4,8 @@
 | --- | --- |
 | Module | sing-box-runsv |
 | Channel | prerelease |
-| Module version | 1.15.0-alpha.17 |
-| sing-box upstream | [v1.15.0-alpha.17](https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-alpha.17) |
+| Module version | 1.15.0-alpha.18 |
+| sing-box upstream | [v1.15.0-alpha.18](https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-alpha.18) |
 
 The module version and versionCode are derived from the upstream sing-box release.
 
@@ -35,12 +35,12 @@ Requires [runsvdir-magisk](https://github.com/sorubedo/runsvdir-magisk) to be in
 ## SHA-256
 
 ```text
-deedba38f5e5585b703c642f9c2e6ce69fa2b7ed8bd0937dadff76aa47c9980b  sing-box-runsv-1.15.0-alpha.17-nomount-arm64-v8a.zip
-796506cb89737ee5f707e49d9e197578a9f4e11f6c20627f9708836902090246  sing-box-runsv-1.15.0-alpha.17-nomount-armeabi-v7a.zip
-22ec143bb72011be4def8b33e366f9a8906887e1f759e78fbbc947fa7bf4d7a4  sing-box-runsv-1.15.0-alpha.17-nomount-x86_64.zip
-5376e4144e9b2815be5206554e8d3441d36bece354e333c5c3e87dca686d715b  sing-box-runsv-1.15.0-alpha.17-nomount-x86.zip
-e1620888905f18f82132a3a2ae679334d8f3fb1237bfd8a5e427d32ddb9b38da  sing-box-runsv-1.15.0-alpha.17-mount-arm64-v8a.zip
-0556a467d94471a295d81577e4378a49db784aaffa8205c70aecce92568a43a1  sing-box-runsv-1.15.0-alpha.17-mount-armeabi-v7a.zip
-8b483a6e9c41e2ae586822c49e537d5dd5132b1ecc9f602a9599795c3ca9d4a8  sing-box-runsv-1.15.0-alpha.17-mount-x86_64.zip
-beff22996ced2bec11e18ba8c2555dbcb61be7959baae2427884511e37b8d62a  sing-box-runsv-1.15.0-alpha.17-mount-x86.zip
+a90bb18936f50cba19591e24782cb841c2cd4f2e1be03c44f96e9d65946a0ac0  sing-box-runsv-1.15.0-alpha.18-nomount-arm64-v8a.zip
+79e2e0d5d4631fac59fb34545ad9602e5d2bc3a1dea058d1ed2a105a49a209c9  sing-box-runsv-1.15.0-alpha.18-nomount-armeabi-v7a.zip
+ae1d7125be497db805fd509f3664d0dce2c8ea0a0150e93bff82ff7f34209db1  sing-box-runsv-1.15.0-alpha.18-nomount-x86_64.zip
+981565c820b45075011ff906edacf5d613b89034484ff10ac9e5a2abbcee5b8f  sing-box-runsv-1.15.0-alpha.18-nomount-x86.zip
+5e43aef0118c9f7a942172400ede526f62f8e82a0676b2d3e59ad2b22c24a45b  sing-box-runsv-1.15.0-alpha.18-mount-arm64-v8a.zip
+32438ce3cf46967ed43a4f5218f4900ba8b86c375dae81c51b2aa7439b7c9984  sing-box-runsv-1.15.0-alpha.18-mount-armeabi-v7a.zip
+061d605711b21d2b123a8fe07ac3bb2de1edde8a28d28ed2fa4dc7b1034b522e  sing-box-runsv-1.15.0-alpha.18-mount-x86_64.zip
+1822325eaaf8231c70b7e1fcb30d0078cb15354456068b1a29408c103756bc4a  sing-box-runsv-1.15.0-alpha.18-mount-x86.zip
 ```
