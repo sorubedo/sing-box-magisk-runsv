@@ -4,8 +4,8 @@
 | --- | --- |
 | Module | sing-box-runsv |
 | Channel | stable |
-| Module version | 1.14.9 |
-| sing-box upstream | [v1.14.9](https://github.com/SagerNet/sing-box/releases/tag/v1.14.9) |
+| Module version | 1.14.10 |
+| sing-box upstream | [v1.14.10](https://github.com/SagerNet/sing-box/releases/tag/v1.14.10) |
 
 The module version and versionCode are derived from the upstream sing-box release.
 
@@ -35,12 +35,12 @@ Requires [runsvdir-magisk](https://github.com/sorubedo/runsvdir-magisk) to be in
 ## SHA-256
 
 ```text
-b2ad6f348bcd60206dfdd7cac48b10fd58d5b1813df062ede1b56cd5e09005ff  sing-box-runsv-1.14.9-nomount-arm64-v8a.zip
-8ccbd12b7c0cf8c0a7651b039741d42ea8909af24b4a6f4babc368f158d689c8  sing-box-runsv-1.14.9-nomount-armeabi-v7a.zip
-36ee8ae2886db35d02e921a6cf8db49cf83a99211c993f4a2ada940ff53d5e24  sing-box-runsv-1.14.9-nomount-x86_64.zip
-1129fdaa27b2460e7508d26971383c8b5dbade6a13e73c698a919ce8df778ecd  sing-box-runsv-1.14.9-nomount-x86.zip
-54b4b8e41e5100ee9db3deaec619d56d11e68015e26292dfc1ca5dfded9699ad  sing-box-runsv-1.14.9-mount-arm64-v8a.zip
-9b8ed4741ebce7f475a2370a468e6a6baa9aa2c9fc7742f11c3c5db9a4e06c4f  sing-box-runsv-1.14.9-mount-armeabi-v7a.zip
-4db763e1b30fa2eb99660ca4ace652063dc382e8d7cdf0362cd2e87e62f470b9  sing-box-runsv-1.14.9-mount-x86_64.zip
-c3b84f93fbb15484b1a3df7ebcc02d38f38707a7753aa250bce0f324a3f5f6a0  sing-box-runsv-1.14.9-mount-x86.zip
+ed20d07e61872ba085187352e8c23be866c4e417ad5c1ee760d87fb2f6988de9  sing-box-runsv-1.14.10-nomount-arm64-v8a.zip
+a19287af4b0aed306fcb5a2d3c79bda91d32c2f8f20fc3642212669c26d24b64  sing-box-runsv-1.14.10-nomount-armeabi-v7a.zip
+e455f630812f8827a20827ae5143387e6e245fd7dc3d2a25b6dce7f5a16d2ad2  sing-box-runsv-1.14.10-nomount-x86_64.zip
+f0420c9c6d8622fcdc13b35eb0529bc6e7ef11d7711ef5b4f05dd66a40d0a61c  sing-box-runsv-1.14.10-nomount-x86.zip
+b8e3b037b8d42bd24a0810f0aff88a60ddbd0f09c060637c29eee3864bc3b51d  sing-box-runsv-1.14.10-mount-arm64-v8a.zip
+063bbb0864a054bff4278ac45cbb185ac7ede19b12cffc856b41071feea2d8aa  sing-box-runsv-1.14.10-mount-armeabi-v7a.zip
+fbcc60a92656dfc2600003b7ef8617a75cbb741485f9d4c4fcbb559ca430bde6  sing-box-runsv-1.14.10-mount-x86_64.zip
+d922bf6a883e05a1db14c472c2e47ebbe9988fbb04d94fe71de62dbcb420cac9  sing-box-runsv-1.14.10-mount-x86.zip
 ```
