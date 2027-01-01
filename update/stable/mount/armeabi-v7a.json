@@ -1,6 +1,6 @@
 {
-  "version": "1.14.12",
-  "versionCode": 11412900,
-  "zipUrl": "https://github.com/sorubedo/sing-box-magisk-runsv/releases/download/v1.14.12/sing-box-runsv-1.14.12-mount-armeabi-v7a.zip",
+  "version": "1.14.13",
+  "versionCode": 11413900,
+  "zipUrl": "https://github.com/sorubedo/sing-box-magisk-runsv/releases/download/v1.14.13/sing-box-runsv-1.14.13-mount-armeabi-v7a.zip",
   "changelog": "https://raw.githubusercontent.com/sorubedo/sing-box-magisk-runsv/main/update/stable/changelog.md"
 }
